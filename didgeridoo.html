@@ -5,34 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Didgeridoo — Sufy Studios</title>
 <meta name="description" content="Didgeridoo: learned from a real didgeridoo, for iPhone, iPad and Android. Support and privacy.">
+<link rel="canonical" href="https://sufystudios.github.io/DroneSynth-Website/didgeridoo.html">
+<meta name="apple-itunes-app" content="app-id=6840491662">
+<meta name="theme-color" content="#0a0d0a">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<script src="nav.js" defer></script>
 </head>
 <body>
-<nav class="site-nav" aria-label="DroneSynth">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Primary">
     <div class="site-nav-inner">
-        <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">DroneSynth</a>
-        <div class="site-links">
-        <a href="index.html">Home</a>
-        <a href="windows.html">Windows</a>
-        <a href="motion.html">MOTION</a>
-        <a href="videos.html">Videos</a>
-        <a href="help.html">Help</a>
+        <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">Sufy Studios</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu">
+            <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>Menu</span>
+        </button>
+        <div class="site-links" id="site-links">
+            <a href="index.html">Home</a>
+            <a href="windows.html">Windows</a>
+            <a href="motion.html">MOTION</a>
+            <a href="videos.html">Videos</a>
+            <a href="didgeridoo.html" aria-current="page">Didgeridoo</a>
+            <a href="modescope.html">ModeScope</a>
+            <a href="help.html">Help</a>
+            <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios &#8599;</a>
         </div>
     </div>
 </nav>
-<main>
+<main id="main">
     <header class="page-header">
+        <img class="app-icon" src="images/didgeridoo-icon.png" alt="Didgeridoo app icon" width="112" height="112">
         <h1>Didgeridoo</h1>
-        <p>Learned from a real didgeridoo</p>
+        <p class="tagline">Learned from a real didgeridoo</p>
+        <div class="store-badges">
+            <a href="https://apps.apple.com/app/id6840491662"><img class="badge-apple" src="images/badge-app-store.svg" alt="Download on the App Store"></a>
+            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.didgsynth"><img class="badge-google" src="images/badge-google-play.png" alt="Get it on Google Play"></a>
+        </div>
+        <p class="platforms">iPhone · iPad · Android</p>
     </header>
 
     <section>
         <p>A didgeridoo on your phone, with a sound learned from a real one. Its tone was learned by a neural network from public-domain recordings of a real didgeridoo, so the drone breathes, buzzes and changes like the real thing. For iPhone, iPad and Android, from Sufy Studios, the makers of DroneSynth.</p>
 
         <h2>What it does</h2>
-        <ul>
+        <ul class="feature-grid">
             <li>Tap to drone, with natural circular breathing</li>
             <li>Hold Toot for the overblown call; tap Bark for a real didgeridoo bark</li>
             <li>Rhythms: Tongue, Double and Gallop, with tap tempo</li>
@@ -43,14 +61,21 @@
         <p>Questions, problems or ideas? Email <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a> and we'll get back to you. It helps to mention your phone model and what you were doing when the problem happened.</p>
         <p><strong>No sound?</strong> Check the volume and that the phone isn't on silent, then tap the play button. On an older phone the app can take a few seconds to start.</p>
 
+        <h2>Leave a tip</h2>
+        <p>Didgeridoo is free. If its drone has found a place in your practice or your day, a small tip helps me keep making it better.</p>
+        <p class="tip-note">One-off, any amount, straight to the developer. No accounts, no subscriptions. Playing and sharing is support too.</p>
+        <a class="button tip" href="https://www.paypal.com/donate/?business=fred.bertram@gmail.com&amp;currency_code=AUD" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.5-9C1 8.5 3 5 6.5 5 8.7 5 10.4 6.3 12 8.4 13.6 6.3 15.3 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.1-9.5 9-9.5 9Z" fill="currentColor"/></svg>Leave a tip on PayPal</a>
+        <p class="tip-fine">PayPal, in Australian dollars. Thank you.</p>
+
         <h2>Privacy</h2>
         <p>Didgeridoo collects no personal data: no accounts, no analytics, no advertising, and nothing is sent to us. Your settings stay on your phone. See the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
 
         <h2>Credits</h2>
         <p>Sound learned from public-domain (CC0) recordings, including Jimmie P Rodgers' didgeridoo and the Versilian Community Sample Library. The didgeridoo (yidaki) comes from the Aboriginal peoples of northern Australia, who have played it for many generations.</p>
     </section>
+
     <footer>
-        <p><a href="didgeridoo.html#support">Support</a> · <a href="privacy-policy.html">Privacy Policy</a></p>
+        <p><a href="didgeridoo.html#support">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios</a></p>
         &copy; 2026 Sufy Studios. All rights reserved.
     </footer>
 </main>
