@@ -13,91 +13,130 @@
 <meta property="og:description" content="On-device tuner, 7 modes explorer, live FFT spectrum, key &amp; mode detector, and polyphonic chord reader for iOS and Android.">
 <meta property="og:url" content="https://sufystudios.github.io/DroneSynth-Website/modescope.html">
 <meta property="og:image" content="https://sufystudios.github.io/DroneSynth-Website/images/modescope-icon.png">
-<meta name="theme-color" content="#0a0d0a">
+<meta name="theme-color" content="#0b0d0d">
 
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
-<script src="nav.js" defer></script>
+<link rel="stylesheet" href="modescope.css">
 </head>
-<body class="modescope-page">
+<body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav" aria-label="Primary">
-    <div class="site-nav-inner">
-        <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">Sufy Studios</a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu">
-            <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span>Menu</span>
-        </button>
-        <div class="site-links" id="site-links">
-            <a href="index.html">Home</a>
-            <a href="windows.html">Windows</a>
-            <a href="motion.html">MOTION</a>
-            <a href="videos.html">Videos</a>
-            <a href="didgeridoo.html">Didgeridoo</a>
-            <a href="modescope.html" aria-current="page">ModeScope</a>
-            <a href="help.html">Help</a>
-            <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios &#8599;</a>
-        </div>
-    </div>
-</nav>
+
+<div class="studio-strip">
+    <nav aria-label="Sufy Studios apps">
+        <a class="studio-home" href="https://sufystudios.github.io/">Sufy Studios</a>
+        <a href="index.html">DroneSynth</a>
+        <a href="didgeridoo.html">Didgeridoo</a>
+        <a href="modescope.html" aria-current="page">ModeScope</a>
+        <a href="https://sufystudios.github.io/bahai-apps/meditations/">Meditations</a>
+        <a href="https://sufystudios.github.io/bahai-apps/mashriq/">Mashriq</a>
+    </nav>
+</div>
+
+<div class="page-nav">
+    <a class="brand" href="modescope.html">ModeScope</a>
+    <a class="link" href="#free-tools">Free tools</a>
+    <a class="link" href="#pro-tools">Pro</a>
+    <a class="link" href="#faq">FAQ</a>
+    <a class="link" href="#support">Support</a>
+    <a class="link" href="#privacy">Privacy</a>
+</div>
+
 <main id="main">
-    <header class="page-header">
-        <img class="app-icon" src="images/modescope-icon.png" alt="ModeScope app icon" width="112" height="112">
-        <div><span class="pill-badge pill-badge--amber">iOS &amp; Android</span></div>
-        <h1>ModeScope</h1>
-        <p class="tagline">An on-device tuner, mode explorer, spectrum scope, and key &amp; chord listener for players and singers.</p>
-        <div class="store-badges">
-            <a class="button button--amber" href="https://play.google.com/store/apps/details?id=xyz.sufystudios.modescope">Get it on Google Play</a>
-            <a class="button-secondary" href="#support">Support &amp; FAQ</a>
+    <header class="hero">
+        <div>
+            <p class="kicker">iOS &amp; Android</p>
+            <h1>What mode <span>is this song?</span></h1>
+            <p class="lede">Play a song near your phone. ModeScope tells you the key and mode, like D Dorian. A precise tuner comes free.</p>
+            <div class="btns">
+                <a class="btn-store btn-store--solid" href="https://play.google.com/store/apps/details?id=xyz.sufystudios.modescope">Get it on Google Play</a>
+                <a class="btn-store btn-store--dark" href="https://apps.apple.com/app/modescope/id6846103333">Download on the App Store</a>
+            </div>
+            <p><a class="btn-ghost" href="#support">Support &amp; FAQ</a></p>
+            <p class="platforms">Runs entirely on your phone or tablet — offline, with no account needed.</p>
         </div>
-        <p class="platforms">Runs entirely on your phone or tablet — offline, with no account needed</p>
-        <nav class="quicklinks" aria-label="On this page">
-            <a href="#free-tools">Free tools</a>
-            <a href="#pro-tools">ModeScope Pro</a>
-            <a href="#faq">FAQ</a>
-            <a href="#support">Support</a>
-            <a href="#privacy">Privacy</a>
-        </nav>
+        <div class="ring" role="img" aria-label="Circle of fifths with the arc on D: the result is D Dorian">
+            <svg viewBox="0 0 440 440" aria-hidden="true" focusable="false">
+                <circle cx="220" cy="220" r="170" fill="none" stroke="#1f2423" stroke-width="44"/>
+                <circle cx="220" cy="220" r="170" fill="none" stroke="#5bdc7c" stroke-width="44" stroke-dasharray="120 950" transform="rotate(-50 220 220)"/>
+                <g fill="#7d8784" font-family="Inter, sans-serif" font-size="20" text-anchor="middle">
+                    <text x="220" y="30">C</text><text x="315" y="55">G</text><text x="385" y="125" fill="#ffffff">D</text><text x="412" y="226">A</text><text x="385" y="325">E</text><text x="315" y="395">B</text><text x="220" y="425">F♯</text><text x="125" y="395">D♭</text><text x="55" y="325">A♭</text><text x="28" y="226">E♭</text><text x="55" y="125">B♭</text><text x="125" y="55">F</text>
+                </g>
+            </svg>
+            <div class="res" aria-hidden="true"><b>D Dorian</b><small>example result</small></div>
+        </div>
     </header>
 
-    <section id="free-tools">
-        <h2>Free tools</h2>
+    <section id="free-tools" aria-labelledby="free-h">
+        <p class="eyebrow">Free tools</p>
+        <h2 id="free-h">Tune, explore, and see the sound</h2>
         <p>Start with three everyday tools right out of the box, built for practice rooms, rehearsals, and stage soundchecks.</p>
-        <div class="feature-grid">
-            <article class="feature-card">
-                <h3>Tuner</h3>
+        <div class="tabs">
+            <article class="tab">
+                <img src="images/modescope-tune.jpg" alt="ModeScope's Tune screen" width="506" height="900" loading="lazy">
+                <h3>Tune</h3>
                 <p>Tune by eye or by ear with a responsive strobe and needle readout, a built-in reference drone, and adjustable A4 calibration.</p>
             </article>
-            <article class="feature-card">
+            <article class="tab">
+                <img src="images/modescope-modes.jpg" alt="ModeScope's Modes screen" width="506" height="900" loading="lazy">
                 <h3>Modes</h3>
                 <p>Explore all 7 modes side by side, hear how each scale feels, or point your camera at a printed key signature to jump straight to the matching key and modes.</p>
             </article>
-            <article class="feature-card">
+            <article class="tab">
+                <img src="images/modescope-spectrum.jpg" alt="ModeScope's Spectrum screen" width="506" height="900" loading="lazy">
                 <h3>Spectrum</h3>
                 <p>See what your instrument is doing in real time with a live FFT spectrum that groups frequencies by note and highlights harmonics.</p>
             </article>
-        </div>
-    </section>
-
-    <section id="pro-tools">
-        <h2 class="accent-amber">ModeScope Pro</h2>
-        <p>An optional one-time purchase unlocks two deeper listening tools for jamming, transcribing, and song study.</p>
-        <div class="feature-grid">
-            <article class="feature-card feature-card--amber">
-                <h3>Key &amp; Mode</h3>
+            <article class="tab">
+                <img src="images/modescope-key-mode.jpg" alt="ModeScope's Key &amp; Mode screen" width="506" height="900" loading="lazy">
+                <h3>Key &amp; Mode <span class="muted">(Pro)</span></h3>
                 <p>Detect the key and mode from live microphone audio, or switch to the Record / File tab to analyse takes and audio files. Check <strong>What Fits</strong> to see notes and chords that work over the groove, and follow changes on the key-change timeline.</p>
             </article>
-            <article class="feature-card feature-card--amber">
-                <h3>Chords</h3>
+            <article class="tab">
+                <img src="images/modescope-chords.jpg" alt="ModeScope's Chords screen" width="506" height="900" loading="lazy">
+                <h3>Chords <span class="muted">(Pro)</span></h3>
                 <p>Listen to polyphonic chords in real time with per-note cents tuning and a Harmonic view, or use the lead-sheet photo reader to scan printed chord diagrams and symbols.</p>
             </article>
         </div>
-        <p class="note note--amber"><strong>One-time purchase:</strong> ModeScope Pro is optional and unlocked directly through Apple's App Store or Google Play. All free tools stay unlocked without it.</p>
     </section>
 
-    <section id="faq">
-        <h2>Common questions</h2>
+    <section id="pro-tools" aria-labelledby="pro-h">
+        <p class="eyebrow">ModeScope Pro</p>
+        <h2 id="pro-h">Key &amp; Mode and Chords</h2>
+        <p>An optional one-time purchase unlocks two deeper listening tools for jamming, transcribing, and song study.</p>
+        <table class="compare">
+            <caption class="sr-only">Free and Pro comparison</caption>
+            <thead>
+                <tr><th scope="col">Tool</th><th scope="col">Free</th><th scope="col">ModeScope Pro</th></tr>
+            </thead>
+            <tbody>
+                <tr><th scope="row">Tuner, Modes, Spectrum</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+                <tr><th scope="row">Key &amp; Mode</th><td>3 free listens</td><td class="yes">Included</td></tr>
+                <tr><th scope="row">Chords</th><td>3 free listens</td><td class="yes">Included</td></tr>
+            </tbody>
+        </table>
+        <p class="price"><strong>ModeScope Pro: US$3.99, paid once.</strong></p>
+        <p class="note"><strong>One-time purchase:</strong> ModeScope Pro is optional and unlocked directly through Apple's App Store or Google Play. All free tools stay unlocked without it.</p>
+    </section>
+
+    <section aria-labelledby="video-h">
+        <p class="eyebrow">Video</p>
+        <h2 id="video-h">What mode is this song?</h2>
+        <figure class="yt">
+            <div class="yt-frame">
+                <a class="yt-lite" href="https://www.youtube.com/watch?v=qApw0Dtb5TQ" data-yt="qApw0Dtb5TQ" data-title="ModeScope: what mode is this song?" aria-label="Play video: ModeScope: what mode is this song?">
+                    <img src="https://i.ytimg.com/vi/qApw0Dtb5TQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                    <span class="yt-play" aria-hidden="true"></span>
+                </a>
+            </div>
+            <figcaption>ModeScope: what mode is this song? <span class="muted">Dec 2026</span></figcaption>
+        </figure>
+        <p class="yt-channel"><a href="https://www.youtube.com/@SufyMusic/videos">More on YouTube →</a></p>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-h">Common questions</h2>
         <details>
             <summary>Why does ModeScope ask for microphone permission?</summary>
             <p>ModeScope needs microphone access to hear your instrument or voice for the Tuner, Spectrum, Key &amp; Mode, and Chords views. Everything is analysed live on your device and never sent to a server.</p>
@@ -120,22 +159,26 @@
         </details>
     </section>
 
-    <section id="support">
-        <h2>Support</h2>
+    <section id="support" aria-labelledby="support-h">
+        <p class="eyebrow">Support</p>
+        <h2 id="support-h">Support</h2>
         <p>Questions, suggestions, or something not reading right? Email <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a> and we'll get back to you. Let us know your phone model, OS version, and instrument if you're reporting an issue.</p>
-        <a class="button button--amber" href="mailto:DroneSynthSupport@icloud.com">Email Support</a>
+        <p><a class="btn-store btn-store--solid" href="mailto:DroneSynthSupport@icloud.com">Email Support</a></p>
     </section>
 
-    <section id="privacy">
-        <h2>Privacy</h2>
-        <p>ModeScope analyses microphone audio, saved recordings, opened files, and camera or photo scans strictly on your device. There are no user accounts, no analytics, no advertising SDKs, and no tracking.</p>
-        <a href="privacy-policy.html">Read the full Privacy Policy &#8594;</a>
+    <section id="privacy" aria-labelledby="privacy-h">
+        <p class="eyebrow">Privacy</p>
+        <h2 id="privacy-h">Privacy</h2>
+        <p class="privacy-line">ModeScope analyses microphone audio, saved recordings, opened files, and camera or photo scans strictly on your device. There are no user accounts, no analytics, no advertising SDKs, and no tracking.</p>
+        <p><a href="privacy-policy.html">Read the full Privacy Policy &#8594;</a></p>
     </section>
-
-    <footer>
-        <p><a href="#support">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios</a></p>
-        &copy; 2026 Sufy Studios. All rights reserved.
-    </footer>
 </main>
+
+<footer class="site-footer">
+    <p>Support: <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/">Sufy Studios</a></p>
+    <p>No accounts. Nothing collected.</p>
+    <p>&copy; 2026 Sufy Studios. All rights reserved.</p>
+</footer>
+<script src="lite-video.js" defer></script>
 </body>
 </html>

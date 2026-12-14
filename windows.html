@@ -22,16 +22,29 @@
 <meta name="twitter:description" content="A free preview of DroneSynth for 64-bit Windows: VST3 and CLAP plugin and standalone app. Download, install, and play it from your phone.">
 <meta name="twitter:image" content="https://sufystudios.github.io/DroneSynth-Website/images/og-image.jpg">
 <meta name="apple-itunes-app" content="app-id=6804345659">
-<meta name="theme-color" content="#0a0d0a">
+<meta name="theme-color" content="#030604">
 
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script src="nav.js" defer></script>
+<script src="lite-video.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav" aria-label="Primary">
+
+<div class="studio-strip">
+    <nav aria-label="Sufy Studios apps">
+        <a class="studio-home" href="https://sufystudios.github.io/">Sufy Studios</a>
+        <a href="index.html" aria-current="page">DroneSynth</a>
+        <a href="didgeridoo.html">Didgeridoo</a>
+        <a href="modescope.html">ModeScope</a>
+        <a href="https://sufystudios.github.io/bahai-apps/meditations/">Meditations</a>
+        <a href="https://sufystudios.github.io/bahai-apps/mashriq/">Mashriq</a>
+    </nav>
+</div>
+
+<nav class="site-nav" aria-label="DroneSynth">
     <div class="site-nav-inner">
         <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">DroneSynth</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu">
@@ -43,13 +56,11 @@
             <a href="windows.html" aria-current="page">Windows</a>
             <a href="motion.html">MOTION</a>
             <a href="videos.html">Videos</a>
-            <a href="didgeridoo.html">Didgeridoo</a>
-            <a href="modescope.html">ModeScope</a>
             <a href="help.html">Help</a>
-            <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios &#8599;</a>
         </div>
     </div>
 </nav>
+
 <main id="main">
     <header class="page-header">
         <h1>DroneSynth for Windows</h1>
@@ -57,26 +68,34 @@
     </header>
 
     <section id="download">
-
         <p>A free preview of DroneSynth for 64-bit Windows: a <strong>VST3</strong> and <strong>CLAP</strong> plugin and a <strong>standalone app</strong>, with the same hardware panel as the iPad and Mac plugin, all 105 of the phone apps' sounds, and an ARP/SEQ that follows your DAW's tempo.</p>
-        <img src="images/desktop-plugin.jpg" alt="The DroneSynth plugin for Windows: oscillators, filter, contours, LFO, effects and ARP/SEQ on one panel" loading="lazy" class="inline-shot">
+        <img class="inline-shot" src="images/desktop-plugin.jpg" alt="The DroneSynth plugin for Windows: oscillators, filter, contours, LFO, effects and ARP/SEQ on one panel" loading="lazy">
         <p class="download-row">
             <a class="button" href="https://github.com/sufystudios/DroneSynth-Website/releases/download/windows-plugin-0.6.3/DroneSynth-Windows.zip">Download for Windows (.zip)</a>
             <span class="muted">Version 0.6.3 · 3.6 MB · Windows 10 or 11, 64-bit</span>
         </p>
+
         <h2>See it played from a phone</h2>
-        <figure class="video-wide">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/eqoB8KxnuIk"
-                    title="My Phone Is Playing a Windows Synth Plugin (Over Wi-Fi)"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
+        <figure class="video-wide yt">
+            <div class="yt-frame">
+                <a class="yt-lite" href="https://www.youtube.com/watch?v=eqoB8KxnuIk" data-yt="eqoB8KxnuIk" data-title="My phone is playing a Windows synth plugin (over Wi-Fi)" aria-label="Play video: My phone is playing a Windows synth plugin (over Wi-Fi)">
+                    <img src="https://i.ytimg.com/vi/eqoB8KxnuIk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                    <span class="yt-play" aria-hidden="true"></span>
+                </a>
             </div>
-            <figcaption>An Android phone's MOTION playing this plugin over Wi-Fi: no cables, no MIDI interface. <a href="motion.html">How to set it up →</a></figcaption>
+            <figcaption>An Android phone's MOTION playing this plugin over Wi-Fi: no cables, no MIDI interface. <a href="motion.html">How to set it up →</a> <span class="yt-meta">Nov 2026</span></figcaption>
         </figure>
+        <div class="yt-grid yt-grid--shorts" style="margin-top:28px">
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=KvHw25awnFE" data-yt="KvHw25awnFE" data-title="Android phone controls a Windows synth plugin" aria-label="Play video: Android phone controls a Windows synth plugin">
+                        <img src="https://i.ytimg.com/vi/KvHw25awnFE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Android phone controls a Windows synth plugin <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+        </div>
     </section>
 
     <section id="guide">
@@ -140,11 +159,12 @@
             <p>Click <strong>STOP DRONE</strong> at the top of the panel. On the phone, turning Drone off or stopping the Controller also silences the plugin.</p>
         </details>
     </section>
-
-    <footer>
-        <p><a href="help.html#support">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios</a></p>
-        &copy; 2026 Sufy Studios. All rights reserved.
-    </footer>
 </main>
+
+<footer class="site-footer">
+    <p>Support: <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/">Sufy Studios</a></p>
+    <p class="fine">No accounts. Nothing collected.</p>
+    <p class="fine">&copy; 2026 Sufy Studios. All rights reserved.</p>
+</footer>
 </body>
 </html>

@@ -22,16 +22,29 @@
 <meta name="twitter:description" content="DroneSynth is a hands-on, analog-style synthesizer for ambient textures, evolving pads and hypnotic drones — on iPhone, iPad, Mac and Android, as a plugin in Logic Pro and GarageBand, and as a free VST3/CLAP plugin for Windows.">
 <meta name="twitter:image" content="https://sufystudios.github.io/DroneSynth-Website/images/og-image.jpg">
 <meta name="apple-itunes-app" content="app-id=6804345659">
-<meta name="theme-color" content="#0a0d0a">
+<meta name="theme-color" content="#030604">
 
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script src="nav.js" defer></script>
+<script src="lite-video.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav" aria-label="Primary">
+
+<div class="studio-strip">
+    <nav aria-label="Sufy Studios apps">
+        <a class="studio-home" href="https://sufystudios.github.io/">Sufy Studios</a>
+        <a href="index.html" aria-current="page">DroneSynth</a>
+        <a href="didgeridoo.html">Didgeridoo</a>
+        <a href="modescope.html">ModeScope</a>
+        <a href="https://sufystudios.github.io/bahai-apps/meditations/">Meditations</a>
+        <a href="https://sufystudios.github.io/bahai-apps/mashriq/">Mashriq</a>
+    </nav>
+</div>
+
+<nav class="site-nav" aria-label="DroneSynth">
     <div class="site-nav-inner">
         <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">DroneSynth</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu">
@@ -43,50 +56,44 @@
             <a href="windows.html">Windows</a>
             <a href="motion.html">MOTION</a>
             <a href="videos.html">Videos</a>
-            <a href="didgeridoo.html">Didgeridoo</a>
-            <a href="modescope.html">ModeScope</a>
             <a href="help.html">Help</a>
-            <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios &#8599;</a>
         </div>
     </div>
 </nav>
+
 <main id="main">
     <header class="hero">
-        <img class="app-icon" src="images/icon-512.png" alt="DroneSynth app icon" width="112" height="112">
-        <h1>DroneSynth</h1>
-        <p class="tagline">A hands-on, analog-style synthesizer built for ambient textures, evolving pads, and hypnotic drones.</p>
-        <div class="store-badges">
-            <a href="https://apps.apple.com/app/dronesynth/id6804345659"><img class="badge-apple" src="images/badge-app-store.svg" alt="Download on the App Store"></a>
-            <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.synthguide"><img class="badge-google" src="images/badge-google-play.png" alt="Get it on Google Play"></a>
+        <div class="hero-copy">
+            <p class="ch-label">Analog-style drone synth</p>
+            <h1>Deep drones from your phone.</h1>
+            <div class="trace" aria-hidden="true">
+                <svg viewBox="0 0 600 110" preserveAspectRatio="none">
+                    <g class="trace-move">
+                        <path d="M0 55 Q37 5 75 55 T150 55 225 55 300 55 375 55 450 55 525 55 600 55 675 55 750 55" stroke="#34d058" stroke-width="2.5" fill="none"/>
+                        <path d="M0 55 Q75 95 150 55 T300 55 450 55 600 55 750 55" stroke="#9ff0b4" stroke-width="1" fill="none" opacity=".6"/>
+                    </g>
+                </svg>
+            </div>
+            <p class="tagline">A hands-on, analog-style synthesizer built for ambient textures, evolving pads, and hypnotic drones.</p>
+            <div class="stats">
+                <div><b>105</b>free sounds</div>
+                <div><b>212</b>premium sounds on 11 shelves</div>
+            </div>
+            <div class="store-badges">
+                <a href="https://apps.apple.com/app/dronesynth/id6804345659"><img class="badge-apple" src="images/badge-app-store.svg" alt="Download on the App Store"></a>
+                <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.synthguide"><img class="badge-google" src="images/badge-google-play.png" alt="Get it on Google Play"></a>
+                <a class="button" href="windows.html">Windows (free)</a>
+            </div>
+            <p class="muted">iPhone · iPad · Mac · Android, and plugins for Logic Pro, GarageBand and Windows DAWs.</p>
         </div>
-        <p class="platforms">iPhone · iPad · Mac · Android — and plugins for Logic Pro, GarageBand and Windows DAWs</p>
+        <div class="hero-phone">
+            <img class="phone" src="images/phone-01-home.jpg" alt="DroneSynth's main synth panel with the filter, envelope and keyboard" width="442" height="960">
+        </div>
     </header>
 
-    <section>
-        <figure class="video-wide">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/tegejGxTz2M"
-                    title="I Tuned My Drone Synth to 448.5 Hz… Then Played It With Our Live Recording"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>I tuned DroneSynth to 448.5 Hz, then played it with our live recording.</figcaption>
-        </figure>
-    </section>
-
-    <section class="gallery">
-        <img src="images/phone-01-home.jpg" alt="DroneSynth's main synth panel with the filter, envelope and keyboard" loading="lazy">
-        <img src="images/phone-02-oscillators.jpg" alt="DroneSynth's oscillator panel with waveform selection" loading="lazy">
-        <img src="images/phone-03-lfo.jpg" alt="DroneSynth's LFO panel modulating the filter" loading="lazy">
-        <img src="images/phone-04-looper.jpg" alt="DroneSynth's looper" loading="lazy">
-        <img src="images/screenshot-motion.jpg" alt="DroneSynth's MOTION tab playing a recorded motion" loading="lazy">
-    </section>
-
-    <section id="features">
-        <h2>What's inside</h2>
+    <section aria-labelledby="ch1">
+        <p class="ch-label">CH1</p>
+        <h2 id="ch1">Sounds</h2>
         <ul>
             <li><strong>Three oscillators</strong> — sine, triangle, square, saw or pink noise, each with its own volume, octave, semitone, fine tune and vibrato.</li>
             <li><strong>Moog Ladder filter</strong> with a full <strong>ADSR</strong> envelope and glide. <strong>Stereo Filters</strong>, a one-time purchase, splits the filter across left and right for wider tones.</li>
@@ -98,16 +105,26 @@
             <li><strong>ARP/SEQ</strong> — an arpeggiator, and a step sequencer you record by playing.</li>
             <li><strong>Looper and recorder</strong> — layer a loop, record a take and share it.</li>
             <li><strong>Master tuning</strong>, including 432 Hz and other pitches.</li>
-            <li><strong>MOTION</strong> — record your knob moves as a loop, and play another device from your phone. <a href="motion.html">More about MOTION →</a></li>
         </ul>
-    </section>
-
-    <section>
+        <div class="gallery">
+            <img src="images/phone-02-oscillators.jpg" alt="DroneSynth's oscillator panel with waveform selection" loading="lazy" width="442" height="960">
+            <img src="images/phone-03-lfo.jpg" alt="DroneSynth's LFO panel modulating the filter" loading="lazy" width="442" height="960">
+            <img src="images/phone-04-looper.jpg" alt="DroneSynth's looper" loading="lazy" width="442" height="960">
+            <img src="images/screenshot-motion.jpg" alt="DroneSynth's MOTION tab playing a recorded motion" loading="lazy">
+        </div>
         <img class="wide-screenshot" src="images/screenshot-landscape.png" alt="DroneSynth's landscape layout with delay and stereo filter panels" loading="lazy">
     </section>
 
-    <section id="plugins">
-        <h2>Plugins for your DAW</h2>
+    <section id="motion" aria-labelledby="ch2">
+        <p class="ch-label">CH2</p>
+        <h2 id="ch2">MOTION</h2>
+        <p>Record your knob moves and notes as a loop, and play another device from your phone. The plugin follows a controller for free.</p>
+        <p><a href="motion.html">More about MOTION →</a></p>
+    </section>
+
+    <section id="plugins" aria-labelledby="ch3">
+        <p class="ch-label">CH3</p>
+        <h2 id="ch3">Plugins for your DAW</h2>
         <p>The same synth runs as a plugin in your music software, with the whole synth on one hardware-style panel.</p>
         <div class="cards">
             <a class="card" href="#plugins-apple">
@@ -128,14 +145,83 @@
         <img class="wide-screenshot" src="images/logic-plugin.jpg" alt="The DroneSynth plugin open in Logic Pro on a Mac" loading="lazy">
     </section>
 
-    <section class="get-it">
-        <h2>Get DroneSynth</h2>
-        <p>Free to download, with optional one-time purchases. <a href="videos.html">Watch it in action →</a></p>
+    <section id="videos" aria-labelledby="ch4">
+        <p class="ch-label">CH4</p>
+        <h2 id="ch4">Videos</h2>
+        <figure class="video-wide yt">
+            <div class="yt-frame">
+                <a class="yt-lite" href="https://www.youtube.com/watch?v=f6SR6RXBQ68" data-yt="f6SR6RXBQ68" data-title="Sounds that move by themselves" aria-label="Play video: Sounds that move by themselves">
+                    <img src="https://i.ytimg.com/vi/f6SR6RXBQ68/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                    <span class="yt-play" aria-hidden="true"></span>
+                </a>
+            </div>
+            <figcaption>Sounds that move by themselves <span class="yt-meta">Dec 2026</span></figcaption>
+        </figure>
+
+        <div class="yt-grid yt-grid--shorts">
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=JcSkJklQ6TA" data-yt="JcSkJklQ6TA" data-title="Eight drones from one synth app" aria-label="Play video: Eight drones from one synth app">
+                        <img src="https://i.ytimg.com/vi/JcSkJklQ6TA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Eight drones from one synth app <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=lATBog1WKbI" data-yt="lATBog1WKbI" data-title="Turn a knob once, the synth plays it back forever" aria-label="Play video: Turn a knob once, the synth plays it back forever">
+                        <img src="https://i.ytimg.com/vi/lATBog1WKbI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Turn a knob once, the synth plays it back forever <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=Asqa6J8hr6w" data-yt="Asqa6J8hr6w" data-title="My iPhone plays the DroneSynth plugin in Logic Pro" aria-label="Play video: My iPhone plays the DroneSynth plugin in Logic Pro">
+                        <img src="https://i.ytimg.com/vi/Asqa6J8hr6w/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>My iPhone plays the plugin in Logic Pro <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+        </div>
+        <p class="yt-channel"><a href="https://www.youtube.com/@SufyMusic/videos">More on YouTube →</a></p>
+
+        <h3 class="live-heading" style="margin-top:40px">Live with DroneSynth</h3>
+        <div class="yt-grid yt-grid--wide">
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=Ljb7w21AK3E" data-yt="Ljb7w21AK3E" data-title="DroneSynth tanpura in a live performance, Hollow Reed, Desert Dreaming" aria-label="Play video: DroneSynth tanpura in a live performance, Hollow Reed, Desert Dreaming">
+                        <img src="https://i.ytimg.com/vi/Ljb7w21AK3E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Tanpura in a live performance: Hollow Reed, “Desert Dreaming” <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=Mhdqx5_E5H4" data-yt="Mhdqx5_E5H4" data-title="DroneSynth demo with flute and Big Sky" aria-label="Play video: DroneSynth demo with flute and Big Sky">
+                        <img src="https://i.ytimg.com/vi/Mhdqx5_E5H4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Flute and Big Sky <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+        </div>
+        <p class="yt-channel"><a href="videos.html">All videos →</a></p>
+    </section>
+
+    <section class="get-it" aria-labelledby="get">
+        <p class="ch-label">Get it</p>
+        <h2 id="get">Get DroneSynth</h2>
+        <p>Free to download, with optional one-time purchases.</p>
         <div class="store-badges">
             <a href="https://apps.apple.com/app/dronesynth/id6804345659"><img class="badge-apple" src="images/badge-app-store.svg" alt="Download on the App Store"></a>
             <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.synthguide"><img class="badge-google" src="images/badge-google-play.png" alt="Get it on Google Play"></a>
         </div>
-        <p class="tip-note" style="margin:1.5rem auto 0">Enjoying it? <a href="help.html#support">Leave a tip on PayPal →</a></p>
+        <p class="tip-note"><a href="help.html#support">Enjoying it? Leave a tip on PayPal →</a></p>
     </section>
 
     <!-- Links to sections that moved to their own pages still land in the right place. -->
@@ -145,11 +231,12 @@
             if (moved[location.hash]) location.replace(moved[location.hash]);
         })();
     </script>
-
-    <footer>
-        <p><a href="help.html#support">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios</a></p>
-        &copy; 2026 Sufy Studios. All rights reserved.
-    </footer>
 </main>
+
+<footer class="site-footer">
+    <p>Support: <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/">Sufy Studios</a></p>
+    <p class="fine">No accounts. Nothing collected.</p>
+    <p class="fine">&copy; 2026 Sufy Studios. All rights reserved.</p>
+</footer>
 </body>
 </html>

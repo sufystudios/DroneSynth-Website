@@ -22,7 +22,7 @@
 <meta name="twitter:description" content="Answers to common questions about DroneSynth, Didgeridoo, and ModeScope, and how to get in touch.">
 <meta name="twitter:image" content="https://sufystudios.github.io/DroneSynth-Website/images/og-image.jpg">
 <meta name="apple-itunes-app" content="app-id=6804345659">
-<meta name="theme-color" content="#0a0d0a">
+<meta name="theme-color" content="#030604">
 
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -31,9 +31,21 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav" aria-label="Primary">
+
+<div class="studio-strip">
+    <nav aria-label="Sufy Studios apps">
+        <a class="studio-home" href="https://sufystudios.github.io/">Sufy Studios</a>
+        <a href="index.html">DroneSynth</a>
+        <a href="didgeridoo.html">Didgeridoo</a>
+        <a href="modescope.html">ModeScope</a>
+        <a href="https://sufystudios.github.io/bahai-apps/meditations/">Meditations</a>
+        <a href="https://sufystudios.github.io/bahai-apps/mashriq/">Mashriq</a>
+    </nav>
+</div>
+
+<nav class="site-nav" aria-label="DroneSynth">
     <div class="site-nav-inner">
-        <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">Sufy Studios</a>
+        <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">DroneSynth</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu">
             <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
             <span>Menu</span>
@@ -43,96 +55,108 @@
             <a href="windows.html">Windows</a>
             <a href="motion.html">MOTION</a>
             <a href="videos.html">Videos</a>
-            <a href="didgeridoo.html">Didgeridoo</a>
-            <a href="modescope.html">ModeScope</a>
             <a href="help.html" aria-current="page">Help</a>
-            <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios &#8599;</a>
         </div>
     </div>
 </nav>
+
 <main id="main">
     <header class="page-header">
         <h1>Help</h1>
         <p class="tagline">Common questions, and how to reach us.</p>
     </header>
 
-    <section id="faq">
-        <h2>Questions</h2>
-        <details>
-            <summary>Is the Windows plugin free?</summary>
-            <p>Yes. MOTION and Stereo Filters are optional purchases in the phone and iPad apps; the plugin follows them for free.</p>
-        </details>
-        <details>
-            <summary>Do I need the phone app to use the Windows plugin?</summary>
-            <p>No. It's a complete synth on its own: play it from your MIDI keyboard or its own keyboard. The app adds wireless control and the stereo filters.</p>
-        </details>
-        <details>
-            <summary>Is there a VST3 for Mac?</summary>
-            <p>On a Mac, use the Audio Unit that comes with the App Store app, in Logic Pro, GarageBand or any AU host. A Mac VST3 and CLAP for other DAWs are on the way.</p>
-        </details>
-        <details>
-            <summary>Which phones can be a controller?</summary>
-            <p>iPhone, iPad, Mac and Android phones with DroneSynth, with MOTION unlocked. A device that follows a controller (the plugin, or DroneSynth on an Android phone) needs nothing extra.</p>
-        </details>
-        <details>
-            <summary>Can my iPhone play DroneSynth on my Android phone?</summary>
-            <p>Yes, over Wi-Fi or a USB cable: see <a href="motion.html#android">Play an Android phone</a>. It's free on the Android phone.</p>
-        </details>
-        <details>
-            <summary>Something's wrong with the Windows plugin</summary>
-            <p>See <a href="windows.html#troubleshooting">Troubleshooting</a> in the Windows guide.</p>
-        </details>
-        <details>
-            <summary>Looking for Didgeridoo help?</summary>
-            <p>If there's no sound, check your phone's volume and silent switch, then tap play (older phones can take a few seconds to start). See <a href="didgeridoo.html#support">Didgeridoo support</a> for more details.</p>
-        </details>
-        <details>
-            <summary>Looking for ModeScope help?</summary>
-            <p>See the <a href="modescope.html#faq">ModeScope FAQ</a> and <a href="modescope.html#support">ModeScope support</a> for microphone permissions, acoustic accuracy, and offline processing.</p>
-        </details>
-    </section>
+    <div class="help-split">
+        <nav aria-label="On this page">
+            <ul style="list-style:none;padding:0;margin:0" class="help-index">
+                <li><a href="#faq">Questions</a></li>
+                <li><a href="#apps">App support guides</a></li>
+                <li><a href="#support">Support</a></li>
+                <li><a href="#privacy">Privacy</a></li>
+            </ul>
+        </nav>
 
-    <section id="apps">
-        <h2>App support guides</h2>
-        <p>Jump straight to the support section for our other music apps.</p>
-        <div class="cards">
-            <a class="card" href="didgeridoo.html#support">
-                <h3>Didgeridoo Support</h3>
-                <p>Playback tips, credits, and help for iPhone, iPad, and Android &#8594;</p>
-            </a>
-            <a class="card" href="modescope.html#support">
-                <h3>ModeScope Support</h3>
-                <p>Tuner, Modes, Spectrum, Key &amp; Mode, and Chords FAQ and support &#8594;</p>
-            </a>
-            <a class="card" href="windows.html#troubleshooting">
-                <h3>Windows Plugin</h3>
-                <p>DAW scanning, standalone audio, and rtpMIDI troubleshooting &#8594;</p>
-            </a>
+        <div>
+            <section id="faq" style="margin-top:0">
+                <h2>Questions</h2>
+                <details>
+                    <summary>Is the Windows plugin free?</summary>
+                    <p>Yes. MOTION and Stereo Filters are optional purchases in the phone and iPad apps; the plugin follows them for free.</p>
+                </details>
+                <details>
+                    <summary>Do I need the phone app to use the Windows plugin?</summary>
+                    <p>No. It's a complete synth on its own: play it from your MIDI keyboard or its own keyboard. The app adds wireless control and the stereo filters.</p>
+                </details>
+                <details>
+                    <summary>Is there a VST3 for Mac?</summary>
+                    <p>On a Mac, use the Audio Unit that comes with the App Store app, in Logic Pro, GarageBand or any AU host. A Mac VST3 and CLAP for other DAWs are on the way.</p>
+                </details>
+                <details>
+                    <summary>Which phones can be a controller?</summary>
+                    <p>iPhone, iPad, Mac and Android phones with DroneSynth, with MOTION unlocked. A device that follows a controller (the plugin, or DroneSynth on an Android phone) needs nothing extra.</p>
+                </details>
+                <details>
+                    <summary>Can my iPhone play DroneSynth on my Android phone?</summary>
+                    <p>Yes, over Wi-Fi or a USB cable: see <a href="motion.html#android">Play an Android phone</a>. It's free on the Android phone.</p>
+                </details>
+                <details>
+                    <summary>Something's wrong with the Windows plugin</summary>
+                    <p>See <a href="windows.html#troubleshooting">Troubleshooting</a> in the Windows guide.</p>
+                </details>
+                <details>
+                    <summary>Looking for Didgeridoo help?</summary>
+                    <p>If there's no sound, check your phone's volume and silent switch, then tap play (older phones can take a few seconds to start). See <a href="didgeridoo.html#support">Didgeridoo support</a> for more details.</p>
+                </details>
+                <details>
+                    <summary>Looking for ModeScope help?</summary>
+                    <p>See the <a href="modescope.html#faq">ModeScope FAQ</a> and <a href="modescope.html#support">ModeScope support</a> for microphone permissions, acoustic accuracy, and offline processing.</p>
+                </details>
+            </section>
+
+            <section id="apps">
+                <h2>App support guides</h2>
+                <p>Jump straight to the support section for our other music apps.</p>
+                <div class="cards">
+                    <a class="card" href="didgeridoo.html#support">
+                        <h3>Didgeridoo Support</h3>
+                        <p>Playback tips, credits, and help for iPhone, iPad, and Android &#8594;</p>
+                    </a>
+                    <a class="card" href="modescope.html#support">
+                        <h3>ModeScope Support</h3>
+                        <p>Tuner, Modes, Spectrum, Key &amp; Mode, and Chords FAQ and support &#8594;</p>
+                    </a>
+                    <a class="card" href="windows.html#troubleshooting">
+                        <h3>Windows Plugin</h3>
+                        <p>DAW scanning, standalone audio, and rtpMIDI troubleshooting &#8594;</p>
+                    </a>
+                </div>
+            </section>
+
+            <section id="support">
+                <h2>Support</h2>
+                <p>Running into an issue, or have a feature request or feedback for DroneSynth, Didgeridoo, or ModeScope? We'd love to hear from you.</p>
+                <a class="button" href="mailto:DroneSynthSupport@icloud.com">Email Support</a>
+
+                <h3 style="margin-top:2rem">Leave a tip</h3>
+                <p>DroneSynth is free to download, and the Windows plugin is free. If it's become part of your music, a small tip helps me keep building it.</p>
+                <p class="tip-note">One-off, any amount, straight to the developer. No accounts, no subscriptions. Playing and sharing is support too.</p>
+                <a class="button tip" href="https://www.paypal.com/donate/?business=fred.bertram@gmail.com&amp;currency_code=AUD" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.5-9C1 8.5 3 5 6.5 5 8.7 5 10.4 6.3 12 8.4 13.6 6.3 15.3 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.1-9.5 9-9.5 9Z" fill="currentColor"/></svg>Leave a tip on PayPal</a>
+                <p class="tip-fine">PayPal, in Australian dollars. Thank you.</p>
+            </section>
+
+            <section id="privacy">
+                <h2>Privacy</h2>
+                <p>Our apps do not collect personal data, do not track you, and do not use analytics or advertising SDKs. Audio processing, presets, and preferences stay on your device.</p>
+                <a href="privacy-policy.html">Read the full Privacy Policy &#8594;</a>
+            </section>
         </div>
-    </section>
-
-    <section id="support">
-        <h2>Support</h2>
-        <p>Running into an issue, or have a feature request or feedback for DroneSynth, Didgeridoo, or ModeScope? We'd love to hear from you.</p>
-        <a class="button" href="mailto:DroneSynthSupport@icloud.com">Email Support</a>
-
-        <h3 style="margin-top:2rem">Leave a tip</h3>
-        <p>DroneSynth is free to download, and the Windows plugin is free. If it's become part of your music, a small tip helps me keep building it.</p>
-        <p class="tip-note">One-off, any amount, straight to the developer. No accounts, no subscriptions. Playing and sharing is support too.</p>
-        <a class="button tip" href="https://www.paypal.com/donate/?business=fred.bertram@gmail.com&amp;currency_code=AUD" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.5-9C1 8.5 3 5 6.5 5 8.7 5 10.4 6.3 12 8.4 13.6 6.3 15.3 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.1-9.5 9-9.5 9Z" fill="currentColor"/></svg>Leave a tip on PayPal</a>
-        <p class="tip-fine">PayPal, in Australian dollars. Thank you.</p>
-    </section>
-
-    <section id="privacy">
-        <h2>Privacy</h2>
-        <p>Our apps do not collect personal data, do not track you, and do not use analytics or advertising SDKs. Audio processing, presets, and preferences stay on your device.</p>
-        <a href="privacy-policy.html">Read the full Privacy Policy &#8594;</a>
-    </section>
-
-    <footer>
-        <p><a href="#support">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios</a></p>
-        &copy; 2026 Sufy Studios. All rights reserved.
-    </footer>
+    </div>
 </main>
+
+<footer class="site-footer">
+    <p>Support: <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/">Sufy Studios</a></p>
+    <p class="fine">No accounts. Nothing collected.</p>
+    <p class="fine">&copy; 2026 Sufy Studios. All rights reserved.</p>
+</footer>
 </body>
 </html>

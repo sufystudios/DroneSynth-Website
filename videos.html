@@ -17,15 +17,28 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sufystudios.github.io/DroneSynth-Website/images/og-image.jpg">
 <meta name="apple-itunes-app" content="app-id=6804345659">
-<meta name="theme-color" content="#0a0d0a">
+<meta name="theme-color" content="#030604">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script src="nav.js" defer></script>
+<script src="lite-video.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav" aria-label="Primary">
+
+<div class="studio-strip">
+    <nav aria-label="Sufy Studios apps">
+        <a class="studio-home" href="https://sufystudios.github.io/">Sufy Studios</a>
+        <a href="index.html" aria-current="page">DroneSynth</a>
+        <a href="didgeridoo.html">Didgeridoo</a>
+        <a href="modescope.html">ModeScope</a>
+        <a href="https://sufystudios.github.io/bahai-apps/meditations/">Meditations</a>
+        <a href="https://sufystudios.github.io/bahai-apps/mashriq/">Mashriq</a>
+    </nav>
+</div>
+
+<nav class="site-nav" aria-label="DroneSynth">
     <div class="site-nav-inner">
         <a class="brand" href="index.html"><img src="images/icon-512.png" alt="" width="28" height="28">DroneSynth</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu">
@@ -37,177 +50,244 @@
             <a href="windows.html">Windows</a>
             <a href="motion.html">MOTION</a>
             <a href="videos.html" aria-current="page">Videos</a>
-            <a href="didgeridoo.html">Didgeridoo</a>
-            <a href="modescope.html">ModeScope</a>
             <a href="help.html">Help</a>
-            <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios &#8599;</a>
         </div>
     </div>
 </nav>
+
 <main id="main">
     <header class="page-header">
         <h1>Videos</h1>
         <p class="tagline">DroneSynth played live, layered under guitar, vocals, and other instruments — and how to do it yourself.</p>
     </header>
 
-    <section>
-        <h2>Featured</h2>
-        <figure class="video-wide">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/eqoB8KxnuIk"
-                    title="My Phone Is Playing a Windows Synth Plugin (Over Wi-Fi)"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>My Phone Is Playing a Windows Synth Plugin (Over Wi-Fi): six premium sounds with MOTION and Stereo Filters, played from an Android phone on the free Windows plugin</figcaption>
-        </figure>
-
-        <figure class="video-wide">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/tegejGxTz2M"
-                    title="I Tuned My Drone Synth to 448.5 Hz… Then Played It With Our Live Recording"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>I Tuned My Drone Synth to 448.5 Hz… Then Played It With Our Live Recording</figcaption>
-        </figure>
-
-        <h2>Tutorial</h2>
-        <figure class="video-wide">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/8hXFlXEHQxc"
-                    title="How to Add a Drone Layer to Any Song (DroneSynth Tutorial)"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>How to Add a Drone Layer to Any Song</figcaption>
-        </figure>
+    <section aria-labelledby="latest">
+        <p class="ch-label">Latest</p>
+        <h2 id="latest">New this month</h2>
+        <div class="yt-grid yt-grid--wide">
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=qApw0Dtb5TQ" data-yt="qApw0Dtb5TQ" data-title="ModeScope: what mode is this song?" aria-label="Play video: ModeScope: what mode is this song?">
+                        <img src="https://i.ytimg.com/vi/qApw0Dtb5TQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>ModeScope: what mode is this song? <span class="yt-meta">Dec 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=f6SR6RXBQ68" data-yt="f6SR6RXBQ68" data-title="Sounds that move by themselves" aria-label="Play video: Sounds that move by themselves">
+                        <img src="https://i.ytimg.com/vi/f6SR6RXBQ68/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Sounds that move by themselves <span class="yt-meta">Dec 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=6-ZlX6omlhs" data-yt="6-ZlX6omlhs" data-title="Didgeridoo: toot, bark, growl" aria-label="Play video: Didgeridoo: toot, bark, growl">
+                        <img src="https://i.ytimg.com/vi/6-ZlX6omlhs/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Didgeridoo: toot, bark, growl <span class="yt-meta">Dec 2026</span></figcaption>
+            </figure>
+        </div>
     </section>
 
-    <h2 class="page-heading">Shorts</h2>
-    <section class="video-grid">
-        <!--
-            Each entry is a 9:16 embed (YouTube Shorts). To add a video:
-            1. Upload it to YouTube or Vimeo.
-            2. Copy this <figure> block.
-            3. For YouTube, set the iframe src to:
-                 https://www.youtube.com/embed/VIDEO_ID
-               For Vimeo:
-                 https://player.vimeo.com/video/VIDEO_ID
-            4. Update the <figcaption> with a short title.
-        -->
-        <figure class="video">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/JcSkJklQ6TA"
-                    title="Eight Drones From One Synth App"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>Eight Drones From One Synth App</figcaption>
-        </figure>
-
-        <figure class="video">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/lATBog1WKbI"
-                    title="Turn A Knob Once, The Synth Plays It Back Forever"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>Turn A Knob Once, The Synth Plays It Back Forever</figcaption>
-        </figure>
-
-        <figure class="video">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/4f2eXMO4qew"
-                    title="112 Premium Sounds"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>112 Premium Sounds</figcaption>
-        </figure>
-
-        <figure class="video">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/4Rx7lekVtEM"
-                    title="Wind Patch"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>Wind Patch</figcaption>
-        </figure>
-
-        <figure class="video">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/sDy01XnnWFc"
-                    title="Simple Ambient Drone"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>Simple Ambient Drone</figcaption>
-        </figure>
-
-        <figure class="video">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/evB0g9EDHSc"
-                    title="Stereo Delay Vs Ping Pong"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>Stereo Delay Vs Ping Pong</figcaption>
-        </figure>
-
-        <figure class="video">
-            <div class="video-frame">
-                <iframe
-                    src="https://www.youtube.com/embed/YftMxkX2t-8"
-                    title="Simple Beat With Looper And Drone"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-            </div>
-            <figcaption>Simple Beat With Looper And Drone</figcaption>
-        </figure>
+    <section aria-labelledby="sounds">
+        <p class="ch-label">CH1 · DroneSynth</p>
+        <h2 id="sounds">DroneSynth sounds</h2>
+        <div class="yt-grid yt-grid--wide">
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=4f2eXMO4qew" data-yt="4f2eXMO4qew" data-title="Premium sounds tour" aria-label="Play video: Premium sounds tour">
+                        <img src="https://i.ytimg.com/vi/4f2eXMO4qew/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Premium sounds tour <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+        </div>
+        <div class="yt-grid yt-grid--shorts" style="margin-top:28px">
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=JcSkJklQ6TA" data-yt="JcSkJklQ6TA" data-title="Eight drones from one synth app" aria-label="Play video: Eight drones from one synth app">
+                        <img src="https://i.ytimg.com/vi/JcSkJklQ6TA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Eight drones from one synth app <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+        </div>
     </section>
 
-    <section class="get-it">
-        <h2>Get DroneSynth</h2>
+    <section aria-labelledby="motion-plugins">
+        <p class="ch-label">CH2 · CH3</p>
+        <h2 id="motion-plugins">MOTION &amp; plugins</h2>
+        <div class="yt-grid yt-grid--wide">
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=2fSPeAtImr8" data-yt="2fSPeAtImr8" data-title="My iPhone is the controller" aria-label="Play video: My iPhone is the controller">
+                        <img src="https://i.ytimg.com/vi/2fSPeAtImr8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>“My iPhone is the controller”: wireless, into Logic Pro &amp; GarageBand <span class="yt-meta">Oct 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=eqoB8KxnuIk" data-yt="eqoB8KxnuIk" data-title="My phone is playing a Windows synth plugin (over Wi-Fi)" aria-label="Play video: My phone is playing a Windows synth plugin (over Wi-Fi)">
+                        <img src="https://i.ytimg.com/vi/eqoB8KxnuIk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>My phone is playing a Windows synth plugin (over Wi-Fi) <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=sciMJxUs-Jg" data-yt="sciMJxUs-Jg" data-title="Live flute and DroneSynth AUv3, new in version 1.3" aria-label="Play video: Live flute and DroneSynth AUv3, new in version 1.3">
+                        <img src="https://i.ytimg.com/vi/sciMJxUs-Jg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Live flute and DroneSynth AUv3, new in version 1.3 <span class="yt-meta">Oct 2026</span></figcaption>
+            </figure>
+        </div>
+        <div class="yt-grid yt-grid--shorts" style="margin-top:28px">
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=lATBog1WKbI" data-yt="lATBog1WKbI" data-title="Turn a knob once, the synth plays it back forever" aria-label="Play video: Turn a knob once, the synth plays it back forever">
+                        <img src="https://i.ytimg.com/vi/lATBog1WKbI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Turn a knob once, the synth plays it back forever <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=Asqa6J8hr6w" data-yt="Asqa6J8hr6w" data-title="My iPhone plays the DroneSynth plugin in Logic Pro" aria-label="Play video: My iPhone plays the DroneSynth plugin in Logic Pro">
+                        <img src="https://i.ytimg.com/vi/Asqa6J8hr6w/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>My iPhone plays the plugin in Logic Pro <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=KvHw25awnFE" data-yt="KvHw25awnFE" data-title="Android phone controls a Windows synth plugin" aria-label="Play video: Android phone controls a Windows synth plugin">
+                        <img src="https://i.ytimg.com/vi/KvHw25awnFE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Android phone controls a Windows synth plugin <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt yt--short">
+                <div class="yt-frame yt-frame--short">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=IkqdXjEymks" data-yt="IkqdXjEymks" data-title="MOTION and iPhone as a wireless AUv3 controller" aria-label="Play video: MOTION and iPhone as a wireless AUv3 controller">
+                        <img src="https://i.ytimg.com/vi/IkqdXjEymks/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="object-fit:cover">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>MOTION and iPhone as a wireless AUv3 controller <span class="yt-meta">Oct 2026</span></figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section aria-labelledby="live">
+        <p class="ch-label">CH4 · Live</p>
+        <h2 id="live">Live with DroneSynth</h2>
+        <div class="yt-grid yt-grid--wide">
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=Ljb7w21AK3E" data-yt="Ljb7w21AK3E" data-title="DroneSynth tanpura in a live performance, Hollow Reed, Desert Dreaming" aria-label="Play video: DroneSynth tanpura in a live performance, Hollow Reed, Desert Dreaming">
+                        <img src="https://i.ytimg.com/vi/Ljb7w21AK3E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Tanpura in a live performance: Hollow Reed, “Desert Dreaming” <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=Mhdqx5_E5H4" data-yt="Mhdqx5_E5H4" data-title="DroneSynth demo with flute and Big Sky" aria-label="Play video: DroneSynth demo with flute and Big Sky">
+                        <img src="https://i.ytimg.com/vi/Mhdqx5_E5H4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Flute and Big Sky <span class="yt-meta">Nov 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=wIt9TPKucd4" data-yt="wIt9TPKucd4" data-title="DroneSynth on Android and iOS with flute and vocals" aria-label="Play video: DroneSynth on Android and iOS with flute and vocals">
+                        <img src="https://i.ytimg.com/vi/wIt9TPKucd4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Android &amp; iOS with flute and vocals <span class="yt-meta">Oct 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=tegejGxTz2M" data-yt="tegejGxTz2M" data-title="I tuned my drone synth to 448.5 Hz, then played it with our live recording" aria-label="Play video: I tuned my drone synth to 448.5 Hz, then played it with our live recording">
+                        <img src="https://i.ytimg.com/vi/tegejGxTz2M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Tuned to 448.5 Hz, played with a live recording <span class="yt-meta">Oct 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=brbmp7EpZN4" data-yt="brbmp7EpZN4" data-title="DroneSynth tuned to harmonium (Indian tuning)" aria-label="Play video: DroneSynth tuned to harmonium (Indian tuning)">
+                        <img src="https://i.ytimg.com/vi/brbmp7EpZN4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Tuned to harmonium (Indian tuning) <span class="yt-meta">Oct 2026</span></figcaption>
+            </figure>
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=PNdM6mCdtR0" data-yt="PNdM6mCdtR0" data-title="DroneSynth with harmonium, flute and vocals" aria-label="Play video: DroneSynth with harmonium, flute and vocals">
+                        <img src="https://i.ytimg.com/vi/PNdM6mCdtR0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>With harmonium, flute and vocals <span class="yt-meta">Oct 2026</span></figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section aria-labelledby="didg">
+        <p class="ch-label">Didgeridoo</p>
+        <h2 id="didg">Didgeridoo</h2>
+        <div class="yt-grid yt-grid--wide">
+            <figure class="yt">
+                <div class="yt-frame">
+                    <a class="yt-lite" href="https://www.youtube.com/watch?v=GWzRDi4dRzM" data-yt="GWzRDi4dRzM" data-title="Didgeridoo: learned from a real didgeridoo (free app)" aria-label="Play video: Didgeridoo: learned from a real didgeridoo (free app)">
+                        <img src="https://i.ytimg.com/vi/GWzRDi4dRzM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <figcaption>Learned from a real didgeridoo (free app) <span class="yt-meta">Dec 2026</span></figcaption>
+            </figure>
+        </div>
+        <p class="yt-channel"><a href="didgeridoo.html">About Didgeridoo →</a></p>
+    </section>
+
+    <section class="get-it" aria-labelledby="get">
+        <p class="ch-label">Get it</p>
+        <h2 id="get">Get DroneSynth</h2>
         <div class="store-badges">
             <a href="https://apps.apple.com/app/dronesynth/id6804345659"><img class="badge-apple" src="images/badge-app-store.svg" alt="Download on the App Store"></a>
             <a href="https://play.google.com/store/apps/details?id=xyz.sufystudios.synthguide"><img class="badge-google" src="images/badge-google-play.png" alt="Get it on Google Play"></a>
+            <a class="button" href="windows.html">Windows (free)</a>
         </div>
+        <p class="yt-channel"><a href="https://www.youtube.com/@SufyMusic/videos">More on YouTube →</a></p>
     </section>
-    <footer>
-        <p><a href="help.html#support">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/" target="_blank" rel="noopener">Sufy Studios</a></p>
-        &copy; 2026 Sufy Studios. All rights reserved.
-    </footer>
 </main>
+
+<footer class="site-footer">
+    <p>Support: <a href="mailto:DroneSynthSupport@icloud.com">DroneSynthSupport@icloud.com</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://sufystudios.github.io/">Sufy Studios</a></p>
+    <p class="fine">No accounts. Nothing collected.</p>
+    <p class="fine">&copy; 2026 Sufy Studios. All rights reserved.</p>
+</footer>
 </body>
 </html>
