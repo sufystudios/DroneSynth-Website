@@ -73,6 +73,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 20px 24px; }
 .btn-store--solid:hover { background: #7ee89a; color: var(--accent-ink); }
 .btn-store--dark { background: var(--dark-btn); color: var(--head); border: 1px solid #323a38; }
 .btn-store--dark:hover { background: #262c2b; color: var(--head); }
+.btns img { height: 44px; width: auto; display: block; }
 .btn-ghost { display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; color: var(--body); font-size: 15px; text-decoration: none; }
 .btn-ghost:hover { color: var(--head); }
 .platforms { font-size: 14px; color: #7d8784; margin: 0; }
