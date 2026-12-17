@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ModeScope — Tuner, Modes, Spectrum, Key &amp; Chord Analyser | Sufy Studios</title>
-<meta name="description" content="ModeScope listens on your device to help you tune, explore modes, read live spectrums, and detect keys and chords — for iPhone, iPad and Android, with an Apple Watch tuner, by Sufy Studios.">
+<meta name="description" content="ModeScope listens on your device to help you tune, explore modes, read live spectrums, and detect keys and chords — for iPhone, iPad and Android, with an Apple Watch tuner and haptic metronome, by Sufy Studios.">
 <link rel="canonical" href="https://sufystudios.github.io/DroneSynth-Website/modescope.html">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ModeScope by Sufy Studios">
 <meta property="og:title" content="ModeScope — Tuner, Modes, Spectrum, Key &amp; Chord Analyser">
-<meta property="og:description" content="On-device tuner, 7 modes explorer, live FFT spectrum, key &amp; mode detector, and polyphonic chord reader for iOS and Android.">
+<meta property="og:description" content="On-device tuner, 7 modes explorer, live FFT spectrum, key &amp; mode detector, and polyphonic chord reader for iOS and Android, plus an Apple Watch tuner and haptic metronome for iPhone.">
 <meta property="og:url" content="https://sufystudios.github.io/DroneSynth-Website/modescope.html">
 <meta property="og:image" content="https://sufystudios.github.io/DroneSynth-Website/images/modescope-icon.png">
 <meta name="theme-color" content="#0b0d0d">
@@ -37,6 +37,7 @@
     <a class="brand" href="modescope.html">ModeScope</a>
     <a class="link" href="#free-tools">Free tools</a>
     <a class="link" href="#pro-tools">Pro</a>
+    <a class="link" href="#watch">Apple Watch</a>
     <a class="link" href="#faq">FAQ</a>
     <a class="link" href="#support">Support</a>
     <a class="link" href="#privacy">Privacy</a>
@@ -121,8 +122,38 @@
 
     <section id="watch" aria-labelledby="watch-h">
         <p class="eyebrow">Apple Watch</p>
-        <h2 id="watch-h">A tuner on your wrist</h2>
-        <p>ModeScope now runs on Apple Watch with iPhone (watchOS 10 or later). Apple Watch is not available on Android. The free strobe tuner works on your wrist, with adjustable A4 calibration and a gentle tap when a note is in tune.</p>
+        <h2 id="watch-h">Tuner and haptic metronome on your wrist</h2>
+        <p>ModeScope now runs on Apple Watch with iPhone (watchOS 10 or later; Apple Watch is not available on Android). The companion Watch app includes a free chromatic strobe tuner and an optional silent wrist-tap metronome.</p>
+        <div class="watch-tabs">
+            <article class="watch-tab">
+                <img src="images/modescope-watch-tuner-intune.png" alt="ModeScope Apple Watch strobe tuner showing A4 at +0.2 cents in tune with green strobe bars" width="416" height="496" loading="lazy">
+                <h3>Strobe Tuner <span class="muted">(Free)</span></h3>
+                <p>Chromatic phase strobe and 0.1-cent readout right on your wrist using the Watch microphone, with adjustable A4 calibration and an optional gentle wrist tap when a note settles within ±3 cents.</p>
+            </article>
+            <article class="watch-tab">
+                <img src="images/modescope-watch-tuner-sharp.png" alt="ModeScope Apple Watch tuner showing E2 at +3.4 cents with Tune down guidance" width="416" height="496" loading="lazy">
+                <h3>Tune at a glance <span class="muted">(Free)</span></h3>
+                <p>Clear sharp/flat guidance (Tune up / Tune down) with a high-contrast OLED strobe and needle bar designed for dark stages and quick checks between songs.</p>
+            </article>
+            <article class="watch-tab">
+                <img src="images/modescope-watch-metronome.png" alt="ModeScope Watch Metronome running at 90 BPM in 4/4 meter on Apple Watch" width="416" height="496" loading="lazy">
+                <h3>Watch Metronome <span class="muted">(IAP)</span></h3>
+                <p>Silent wrist-tap haptics that keep pulsing even with your wrist down (10-minute practice sessions), Digital Crown BPM (30–220), tap tempo, meters (Off, 2/4, 3/4, 4/4, 5/4, 6/8, 7/8) with beat-1 accent, and iPhone remote control from the Tune tab.</p>
+            </article>
+        </div>
+        <table class="compare">
+            <caption class="sr-only">Apple Watch free and paid comparison</caption>
+            <thead>
+                <tr><th scope="col">Apple Watch feature</th><th scope="col">Free</th><th scope="col">Watch Metronome</th></tr>
+            </thead>
+            <tbody>
+                <tr><th scope="row">Chromatic strobe tuner, A4 calibration &amp; in-tune tap</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+                <tr><th scope="row">Silent haptic metronome (30–220 BPM, tap tempo, meters &amp; accents)</th><td>&mdash;</td><td class="yes">Included</td></tr>
+                <tr><th scope="row">Wrist-down practice sessions &amp; iPhone remote control</th><td>&mdash;</td><td class="yes">Included</td></tr>
+            </tbody>
+        </table>
+        <p class="price"><strong>Watch Metronome: US$1.99, paid once.</strong></p>
+        <p class="note"><strong>Separate Apple Watch purchase:</strong> Watch Metronome is an optional one-time in-app purchase on the App Store (with Family Sharing included), separate from ModeScope Pro. It requires a paired Apple Watch (watchOS 10 or later) and is not available on Android. The Apple Watch strobe tuner stays free without it.</p>
     </section>
 
     <section aria-labelledby="video-h">
@@ -157,7 +188,11 @@
         </details>
         <details>
             <summary>Does ModeScope work offline?</summary>
-            <p>Yes. Pitch tuning, spectrum display, mode exploration, key and chord detection, and photo reading all run locally on your device with no internet connection required.</p>
+            <p>Yes. Pitch tuning, spectrum display, mode exploration, key and chord detection, and photo reading all run locally on your device with no internet connection required. The Apple Watch tuner and haptic metronome also run completely offline on your wrist.</p>
+        </details>
+        <details>
+            <summary>Does ModeScope Pro include Watch Metronome?</summary>
+            <p>No. On Apple Watch, the chromatic strobe tuner is completely free, while Watch Metronome is a separate US$1.99 one-time purchase (with Family Sharing included) for iPhone and Apple Watch. Keeping it separate means iPhone-only and Android users do not pay for a Watch-only feature.</p>
         </details>
         <details>
             <summary>Where do my recordings and opened audio files go?</summary>
